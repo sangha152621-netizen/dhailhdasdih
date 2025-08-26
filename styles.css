@@ -1,0 +1,42 @@
+body{
+    background-color:#ffffff ;
+    color: rgb(255, 0, 0);
+    font-family:'Times New Roman', Times, serif;
+    margin: 0 auto;     
+}
+div.main{
+    background-color:#653f2efb;
+    min-height: 700px;
+    width: 450px;
+    border: 3px solid #000;
+    border-radius: 5px;
+    margin: 0 auto;
+}
+header{
+    background-color:#653f2efb;
+    color: bisque;
+    min-height:30px;
+    border: 1px solid#000;
+    border-radius: 3px;
+}
+div.menu{   
+        background-color: rgb(34, 64, 68);
+        min-height: 50px;
+        color: #61b674;
+        border: 1px solid #000;
+        border-radius: 3px;
+}
+main{
+    background-color: #6ace45;
+    color: #df5734;
+    min-height:500px ;
+    border: 1px solid#000;
+    border-radius: 3px;
+}
+footer{
+    background-color: #1edaa5;
+    color: #e1ff02;
+    min-height:20px;
+    border: 1px solid#000;
+    border-radius: 3px
+}
